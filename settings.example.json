@@ -1,0 +1,13 @@
+{
+  "LogPath": "C:\\Tools\\Deskflow\\deskflow.log",
+  "MonitorTool": "C:\\Tools\\ControlMyMonitor\\ControlMyMonitor.exe",
+  "MonitorId": "Primary",
+  "DesktopName": "Desktop",
+  "MacBookName": "MacBook",
+  "DesktopInput": 15,
+  "MacBookInput": 17,
+  "ConsoleInput": 18,
+  "UseBrightnessProfiles": false,
+  "DesktopBrightness": 75,
+  "MacBookBrightness": 40
+}
